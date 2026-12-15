@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MainCrafts - Landing Page</title>
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  /* Header part */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background: white;
+    box-shadow: 0px 2px 10px lightgray;
+  }
+
+  .logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #667eea;
+  }
+
+  nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+  }
+
+  nav a:hover {
+    color: #667eea;
+  }
+
+  /* Hero section - main part */
+  #hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+  }
+
+  #hero h1 {
+    font-size: 45px;
+    margin-bottom: 10px;
+  }
+
+  #hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+  }
+
+  .btn {
+    background: white;
+    color: #764ba2;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  .btn:hover {
+    background: #fff0f5;
+  }
+
+  /* Features section */
+  .features {
+    padding: 50px;
+    text-align: center;
+  }
+
+  .features h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+  }
+
+  .features p {
+    color: gray;
+    margin-bottom: 30px;
+  }
+
+  .cards {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .card {
+    background: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px lightgray;
+  }
+
+  .card i {
+    font-size: 30px;
+    color: #667eea;
+    margin-bottom: 10px;
+  }
+
+  .card h3 {
+    margin-bottom: 8px;
+  }
+
+  .card p {
+    font-size: 14px;
+    color: gray;
+  }
+
+  /* Footer */
+  footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+  }
+
+  footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0px 10px;
+  }
+
+  /* For mobile */
+  @media (max-width: 700px) {
+    .cards {
+      flex-direction: column;
+      align-items: center;
+    }
+    #hero h1 {
+      font-size: 32px;
+    }
+    header {
+      padding: 15px 20px;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+  <div class="logo">MainCrafts</div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<section id="hero">
+  <h1>Welcome to MainCrafts</h1>
+  <p>Build modern web solutions with us</p>
+  <a href="#" class="btn">Get Started</a>
+</section>
+
+<!-- Features -->
+<div class="features">
+  <h2>Why Choose Us?</h2>
+  <p>Everything you need to start your tech career</p>
+
+  <div class="cards">
+    <div class="card">
+      <i class="fa-solid fa-code"></i>
+      <h3>Learn By Doing</h3>
+      <p>We learn with practical tasks and real projects.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-laptop-code"></i>
+      <h3>Web Development</h3>
+      <p>Learn HTML, CSS, JavaScript and build websites.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-chart-line"></i>
+      <h3>Data & AI</h3>
+      <p>Learn Python, Data Analytics and AI tools.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-certificate"></i>
+      <h3>Certificate</h3>
+      <p>Get certificate and projects for interviews.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Contact</a>
+  <p style="margin-top:10px; font-size:13px;">© 2026 MainCrafts Technology. Made by Pushpa Sri Kampati</p>
+</footer>
+
+</body>
+</html>
